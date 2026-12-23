@@ -1,0 +1,25 @@
+{
+  "name": "Curso-Playwright",
+  "version": "1.0.0",
+  "description": "Curso de Playwright con Typescript",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "Edson Cervera",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.26.0",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
